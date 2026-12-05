@@ -47,7 +47,7 @@ python code/explore_unitfidelity.py --root results
 python code/analyze_scan.py --root results
 python code/analyze_grads.py --root results
 python code/gen_audit.py --root results --audit audit
-python code/make_figs.py --root results
+python code/make_figs.py --root results --overlay results_e2
 python paper/make_numbers.py results/summary numbers.tex
 ```
 The same commands with `--root results_e2` reproduce the replication tables. For the pooled tables, copy the files of
